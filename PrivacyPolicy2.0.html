@@ -2,124 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy &amp; Terms (2.0) – QuickBill</title>
-<meta name="description" content="QuickBill 2.0 privacy policy and terms: invoices stay on your phone, purchases are validated by Apple and RevenueCat.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://szaheerabbas.github.io/quickbill/privacy.html">
+<meta http-equiv="refresh" content="0; url=privacy.html">
+<script>
+  // The canonical page is privacy.html. Preserve #terms (or any hash) when redirecting.
+  (function () {
+    var hash = window.location.hash || "";
+    window.location.replace("privacy.html" + hash);
+  })();
+</script>
 <style>
-  :root {
-    --ink: #1b1535;
-    --muted: #5b5675;
-    --paper: #ffffff;
-    --tint: #f3effe;
-    --line: #e4dff3;
-    --brand: #5a00c8;
-    color-scheme: light dark;
-  }
+  :root { --ink: #1b1535; --muted: #5b5675; --paper: #ffffff; --brand: #5a00c8; color-scheme: light dark; }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --ink: #edeaf8;
-      --muted: #a9a3c4;
-      --paper: #14102b;
-      --tint: #221b45;
-      --line: #2f2759;
-      --brand: #c2a5ff;
-    }
+    :root { --ink: #edeaf8; --muted: #a9a3c4; --paper: #14102b; --brand: #c2a5ff; }
   }
-
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-
   body {
     margin: 0;
     background: var(--paper);
     color: var(--ink);
     font: 17px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    padding: 2rem 1.25rem;
   }
-
-  .wrap { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
-
-  header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-  .brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
-  nav { display: flex; gap: 1.25rem; font-size: 0.95rem; }
-
+  main { max-width: 42rem; margin: 0 auto; }
   a { color: var(--brand); text-underline-offset: 3px; }
-  a:focus-visible, summary:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 4px; }
-
-  h1 { font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; margin: 3.25rem 0 0.5rem; }
-  .updated { color: var(--muted); margin: 0; font-size: 0.95rem; }
-
-  .summary { background: var(--tint); border-radius: 18px; padding: 1.5rem; margin: 2rem 0 2.5rem; }
-  .summary p { margin: 0; }
-  .summary .lead { font-size: 1.3rem; line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; }
-  .summary .more { margin-top: 0.75rem; color: var(--muted); }
-
-  h2 { font-size: 1.25rem; line-height: 1.3; letter-spacing: -0.01em; margin: 2.5rem 0 0.5rem; }
   p { margin: 0 0 1rem; }
-  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
-  li { margin-bottom: 0.5rem; }
-  dl { margin: 0 0 1rem; }
-  dt { font-weight: 600; margin-top: 0.75rem; }
-  dd { margin: 0.15rem 0 0; }
-
-  footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
-  footer p { margin: 0 0 0.35rem; }
+  .muted { color: var(--muted); }
 </style>
 </head>
 <body>
-<div class="wrap">
-
-  <header>
-    <a class="brand" href="index.html" aria-label="QuickBill">
-      <svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true">
-        <rect width="120" height="120" rx="28" fill="#6B00EC"/>
-        <path d="M29.2 16H71L90.8 35.8V104H29.2Z" fill="#fff"/>
-        <path d="M71 16V35.8H90.8Z" fill="#CDBDFF"/>
-        <path d="M66.05 39.1L45.15 69.9H58.35L51.75 89.7L74.85 58.9H61.65Z" fill="#F5B31B"/>
-      </svg>
-      QuickBill
-    </a>
-    <nav>
-      <a href="PrivacyPolicy2.0.html" aria-current="page">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="support.html">Support</a>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Privacy Policy &amp; Terms</h1>
-    <p class="updated">Applies to QuickBill 2.0 and later · Last updated: December 2026</p>
-
-    <h2>1. Overview</h2>
-    <p>QuickBill is built to keep your business data private. All of your information — company profile, customers, products, invoices, estimates and settings — is stored only on your phone. We do not run servers that store your business data, and no account is required.</p>
-    <h2>2. What data the app keeps</h2>
-    <p>Everything you create stays in the app's local storage on this device: your company details, logo, signatures, customers, products, invoices, estimates and payment records. Deleting the app or resetting it removes this data.</p>
-    <h2>3. Backups</h2>
-    <p>Backups exist only when you export one. The file is created on your device and shared through your device's share sheet — we never receive a copy. Keep backup files somewhere private, because they contain your customers' details.</p>
-    <h2>4. Permissions</h2>
-    <p>The app asks for photo access only when you upload a logo, and for notifications only if you turn payment reminders on. You can revoke either at any time in your phone's settings.</p>
-    <h2>5. Subscriptions &amp; purchases</h2>
-    <p>QuickBill Pro subscriptions are bought through the App Store. Apple handles payment, receipts and subscription management under its own privacy policy, so we never see your payment details. To validate a purchase and restore it on a new phone, the app uses RevenueCat, which receives an anonymous app user ID, your purchase and renewal status, and the app version and region. That is used to provide and manage the subscription, never for advertising, and is never linked to what you enter in the app.</p>
-    <h2>6. Contact</h2>
-    <p>Questions about privacy? Email quickbillapp.support@gmail.com and we'll reply within one business day.</p>
-
-    <h2 style="margin-top:2.5rem">Terms of Use</h2>
-
-    <h2>7. Acceptance</h2>
-    <p>By using QuickBill you agree to these terms. If you do not agree, please do not use the app.</p>
-    <h2>8. Using the app</h2>
-    <p>QuickBill is provided for creating and managing your own business invoices and estimates. You are responsible for the accuracy of the information you enter and for the invoices you send. Do not use the app for anything unlawful.</p>
-    <h2>9. Subscriptions</h2>
-    <p>QuickBill Pro is an auto-renewable subscription billed through your Apple ID. It renews automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel it in your App Store account settings. The free tier allows 5 invoices per calendar month; estimates and reminders are always free.</p>
-    <h2>10. Liability</h2>
-    <p>The app is provided "as is". While we work hard to keep it reliable, we are not liable for lost data, missed reminders or business losses. Please keep regular backups of your invoices — it takes one tap in Settings.</p>
-  </main>
-
-  <footer>
-    <p>© 2026 Syed Abbas</p>
-    <p><a href="https://szaheerabbas.github.io/quickbill/PrivacyPolicy2.0.html">Privacy Policy</a> · <a href="https://szaheerabbas.github.io/quickbill/terms.html">Terms of Use</a> · <a href="https://szaheerabbas.github.io/quickbill/support.html">Support</a></p>
-  </footer>
-
-</div>
+<main>
+  <h1>Privacy Policy &amp; Terms</h1>
+  <p>This page has moved to <a href="privacy.html">privacy.html</a>.</p>
+  <p class="muted">If you are not redirected automatically, open the new page above. The Terms of Use begin at <a href="privacy.html#terms">privacy.html#terms</a>.</p>
+</main>
 </body>
 </html>
